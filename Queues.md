@@ -1,7 +1,9 @@
 # Queues
 
 ## Routing Queues
+
 | **Route Queue** | **Queues** |
+|-----------------|------------|
 | route | short, normal, long, xlong |
 | scgc-route | scgc-[short, normal, long] |
 
