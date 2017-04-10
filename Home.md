@@ -1,5 +1,5 @@
 Welcome to the Charlie wiki!
 
 
-[Queues](queues)
-[Monitoring](monitoring)
+[Queues](queues) 
+[Monitoring](monitoring) 
