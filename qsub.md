@@ -13,6 +13,39 @@ A job submitted with these requests runs for 100 hours at most; after this limit
 
 Also, the job is allocated two compute nodes (select=2) and each node is scheduled to run 8 MPI processes (mpiprocs=8).  It is the task of the user to instruct mpirun to use this allocation appropriately, i.e. to start 16 processes which are mapped to the 16 cores available for the job.  More information on how tu run MPI application can be found in this guide.
 
+## Submitting jobs with the command qsub
+
+Supposing you already have a PBS submission script ready (call it submit.sh), the job is submitted to the execution queue with the command qsub script.sh.  The queueing system prints a number (the job id) almost immediately and returns control to the linux prompt.  At this point the job is already in the submission queue.
+
+Once you have submitted the job it will sit in a pending queue for some time (how long depends on the demands of your job and the demand on the service).  You can monitor the progress of the job using the command qstat.
+
+Once the job is run you will see files with names like "job.e1234" and "job.o1234", either in your home directory or in the directory you submitted the job from (depending on how your job submission script is written).  The ".e" files contain error messages.  The ".o" files contain "standard output" which is essentially what the application you ran would normally have printed onto the screen.  The ".e" file contains the possible error messages issued by the application; on a correct execution without errors, this file can be empty.
+
+Read all the options for qsub on the Linux manual using the command man qsub.
+
+
+## Monitoring jobs with the command qstat
+
+qstat is the main command for monitoring the state of systems, groups of jobs or individual jobs.  The simple qstat command gives a list of jobs which looks something like this:
+
+```
+Job id            Name             User              Time Use S Queue
+----------------  ---------------- ----------------  -------- - -----
+1121.hal          jobName1         bob               0:45:05  R devel       
+1152.hal          jobName2         mary              12:40:56 R long       
+1226.hal          jobName3         steve                    0 Q devel
+```
+
+The first column gives the job ID, the second the name of the job (specified by the user in the submission script) and the third the owner of the job.  The fourth column gives the elapsed time for each particular job.  The fifth column is the status of the job (R=running, Q=waiting, E=exiting, H=held, S=suspended).  The last column is the queue for the job (a job scheduler can manage different queues serving different purposes).
+
+Some other useful qstat features include:
+
+-u for showing the status of all the jobs of a particular user, e.g. qstat -u bob for user bob;
+-p for showing time as percentage of the wallclock requested in the submission script;
+-i for showing the status of a particular job, e.g. qstat -i 1121 for job with the id 1121.
+Read all the options for qstat on the Linux manual using the command man qstat.
+
+
 ## Command Line
 You can submit jobs without a submit script, but it can be more cumbersome.
 
