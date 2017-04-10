@@ -1,5 +1,36 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22558.svg)](https://doi.org/10.5281/zenodo.22558)
 
+Using the PBS job scheduler
+
+To run an application, the user launches a **job** on one of the OSC systems.  A job contains both the details of the processing to carry out (name and version of the application, input and output, etc.) and directives for the computer resources needed (number of cpus, amount of memory).
+
+Jobs are run as batch jobs, i.e. in an unattended manner.  Typically, a user logs in on one of the OSC systems, sends a job to the execution queue and often logs out.
+
+Jobs are managed by a **job scheduler**, a piece of software which is in charge of
+
+* allocating the computer resources requested for the job,
+* running the job and
+* reporting back to the user the outcome of the execution.
+
+Running a job involves at the minimum the following steps
+
+* preparing a submission script and
+* submitting the job to execution.
+
+The OSC uses a commercial job scheduler called PBS Professional.  This guide describes basic job submission and monitoring for PBS Professional:
+
+* preparing a submission script,
+* submitting a job to the queue,
+* monitoring a job execution and
+* deleting a job from the queue.
+
+In addition, some more advanced topics are covered:
+
+* PBS environment variables,
+* PBS array jobs,
+* PBS jobs using scratch disk space and
+* PBS jobs with conditional execution.
+
 ## Preparing a PBS submission script
 
 A submission script is a shell script that
