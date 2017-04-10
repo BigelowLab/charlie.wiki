@@ -1,5 +1,57 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22558.svg)](https://doi.org/10.5281/zenodo.22558)
 
+## Preparing a PBS submission script
+
+A submission script is a shell script that
+
+* describes the processing to carry out (e.g. the application, its input and output, etc.) and
+* requests computer resources (number of cpus, amount of memory) to use for processing.
+
+Suppose we want to run a molecular dynamics MPI application called foo with the following requirements
+
+* the run uses 32 processes,
+* the job will not run for more than 100 hours,
+* the job is given the name "protein123" and
+* the user should be emailed when the job starts and stops or aborts.
+* The number of processors available on each cluster node is 8, so a total of 4 nodes are required.  Supposing no input needs to be specified, the following PBS submission script should do the job
+
+```bash
+#!/bin/bash
+
+# set the number of nodes and processes per node
+#PBS -l select=4:mpiprocs=8
+
+# set max wallclock time
+#PBS -l walltime=100:00:00
+
+# set name of job
+#PBS -N protein123
+
+# mail alert at (b)eginning, (e)nd and (a)bortion of execution
+#PBS -m bea
+
+# send mail to the following address
+#PBS -M my.address@dept.ox.ac.uk
+
+# use submission environment
+#PBS -V
+
+# start job from the directory it was submitted
+cd $PBS_O_WORKDIR
+
+# define MPI host details
+. enable_hal_mpi.sh
+
+# run through the mpirun launcher
+mpirun $MPI_HOSTS foo
+```
+
+The script starts with #!/bin/bash (also called a shebang), which makes the submission script also a Linux bash script.
+
+The script continues with a series of lines starting with #.  For bash scripts these are all comments and are ignored.  For PBS, the lines starting with #PBS are directives requesting job scheduling resources.  (NB: it's very important that you put all the PBS directives at the top of a script, before any other commands are used; any #PBS directive coming after a bash script command is ignored by PBS!)
+
+The final part of a script is normal Linux bash scripting and describes the set of operations to follow as part of the job.  In this case, this involves running the MPI-based application foo through the MPI utility mpirun.
+
 ## PBS job submission directives
 
 Directives are job specific requirements given to the job scheduler.
