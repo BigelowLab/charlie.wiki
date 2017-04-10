@@ -46,6 +46,64 @@ Some other useful **qstat** features include:
 
 Read all the options for qstat on the Linux manual using the command man qstat.
 
+## Deleting jobs with the command qdel
+
+Use the **qdel** command to delete a job, e.g. **qdel 1121** to delete job with id 1121.  A user can delete own jobs at any time, whether the job is pending (waiting in the queue) or running.  A user cannot delete the jobs of another user.  Normally, there is a (small) delay between the execution of the **qdel** command and the time when the job is dequeued and killed.  Occasionally a job may not delete properly, in which case, the Bigelow support team can delete it.
+
+# PBS environment variables
+
+At the time a job is launched into execution, PBS defines multiple environment variables, which can be used from within the submission script to define the correct workflow of the job.  The most useful of these environment variables are the following:
+
+* **PBS_O_WORKDIR**, which points to the directory where the qsub command is issued,
+* **PBS_NODEFILE**, which point to a file that lists the hosts (compute nodes) on which the job is run,
+* **PBS_JOBID**, which is a unique number PBS assigns to a job and
+* **TMPDIR**, which points to a directory on the scratch (local and fast) disk space that is unique to a job.
+
+
+**PBS_O_WORKDIR** is typically used at the beginning of a script to go to the directory where the qsub command was issued, which is frequently also the directory containing the input data for the job, etc.  The typical use is
+
+`cd $PBS_O_WORKDIR`
+
+used inside a submission script.
+
+**PBS_NODEFILE** is typically used to define the environment for the parallel run, for mpirun in particular.  Normally, this usage is hidden from users inside a script (e.g. enable_hal_mpi.sh), which defines the environment for the user.
+
+**PBS_JOBID** is useful to tag job specific files and directories, typically output files or run directories.  For instance, the submission script line
+
+`myApp > $PBS_JOBID.out`
+
+runs the application myApp and redirects the standard output to a file whose name is given by the job id.  (NB: the job id is a number assigned by PBS and differs from the character string name given to the job in the submission script by the user.)
+
+**TMPDIR** is the name of a scratch disk directory unique to the job.  The scratch disk space has faster access than the disk space where the user home and data areas reside and benefits applications that have a sustained and large amount of I/O.  Typically, such a job involves copying the input files to the scratch space, running the application on scratch and copying the results to the submission directory.  This usage is discussed in a separate section.
+
+## PBS array jobs
+
+Arrays are a feature of PBS which allows you to submit a series of jobs using a single submission command described by a single submission script.  A typical use of this is the need to batch process a large number of very similar jobs, which have similar input and output.
+
+A job array is a single job with a list of sub-jobs.  To submit an array job, use the -J flag to describe a range of sub-job indices.  For example
+
+`qsub -J 1-100 script.sh`
+
+submits a job array whose sub-jobs are indexed from 1 to 100.  Also,
+
+`qsub -J 100-200 script.sh`
+
+submits a job array whose sub-jobs are indexed from 100 to 200.  Furthermore,
+
+`qsub -J 100-200:2 script.sh`
+
+submits a job array whose sub-jobs are indexed from 100 to 200 with a step of 2, i.e. the indices are 100, 102, 104, etc.
+
+The typical submission script for a job array uses the index of each sub-job to define the task specific for each sub-job, e.g. the name of the input file or of the output directory.  The sub-job index is given by the PBS variable **PBS_ARRAY_INDEX**.  To illustrate its use, consider the application myApp processes some files named input_*.dat (taken as input), with * ranging from 1 to 100.  This processing is described in a single submission script called submit.sh, which contains the following line
+
+m`yApp < input_$PBS_ARRAY_INDEX.dat > output_$PBS_ARRAY_INDEX.dat`
+
+A job array is submitted using this script, with the command qsub -J 1-100 script.sh.  When a sub-job is executed, the file names in the line above are expanded using the sub-job index, with the result that each sub-job processes a unique input file and outputs the result to a unique output file.
+
+
+
+
+
 ## Command Line
 You can submit jobs without a submit script, but it can be more cumbersome.
 
