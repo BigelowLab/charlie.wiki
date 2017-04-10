@@ -20,6 +20,7 @@
 
 ## SCGC-only Queues
 | **Queue** | **Walltime** | **Host** | **CPU** | **Memory** | **Jobs** |
+|--|--|--|--|--|--|
 | scgc-short | 8h | c2 |
 | scgc-normal | 7d | c2 |
 | scgc-long | 30d | c2 |
