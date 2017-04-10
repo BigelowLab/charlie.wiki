@@ -1,4 +1,7 @@
-Welcome to the Charlie wiki!
+charlie (n) 1. _(british)_ Fool. 2. (n) a communications code word for the letter. c 3. (n) Bigelow's High Performance Computer.
+
+## PBS Pro
+[Queues](queues) 
 
 ## PBS Pro
 [Queues](queues)  
