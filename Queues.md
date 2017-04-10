@@ -10,6 +10,7 @@
 
 ## General Queues
 | **Queue** | **Walltime** | **Host** | **CPU** | **Memory** | **Jobs** |
+|--|--|--|--|--|--|
 | short | 3h | c1 |
 | normal | 5h | c1 |
 | long | 24h | c1 |
