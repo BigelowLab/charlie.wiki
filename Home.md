@@ -8,5 +8,6 @@ Welcome to the Charlie wiki!
 ## Modules
 [Using Modules](modules)  
 
-## Wrappers
+## Software
 [Software Wrappers](wrappers)  
+[Mothur](mothur)  
