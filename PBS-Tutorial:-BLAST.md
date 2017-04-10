@@ -5,7 +5,7 @@ What do you do?
 ### Getting on Charlie:
 1. On your local machine, move your fasta file into a directory system that you have access to on Charlie.  
 
-2. Open up a terminal, sign into charlie ```ssh username@charlie.bigelow.org```  
+2. Open up a terminal, sign into the charlie front end ```ssh username@cfe.bigelow.org```  
 
 3. Navigate into the directory that contains your fasta file ```cd /mounted/fs/blasts/```  
 3a. Check to see that your fasta file is in the directory you've navigated to: ```ls my_seqs.fasta```
