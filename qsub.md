@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22558.svg)](https://doi.org/10.5281/zenodo.22558)
+
 ## Command Line
 You can submit jobs without a submit script, but it can be more cumbersome.
 
