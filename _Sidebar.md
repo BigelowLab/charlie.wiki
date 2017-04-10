@@ -1,14 +1,11 @@
 ## PBS Pro
-[Queues](queues) 
-
-## PBS Pro
-[Queues](queues)  
-[Submitting Jobs](qsub)  
-[Monitoring](qstat)  
+[Queues](pbs/queues)  
+[Submitting Jobs](pbs/qsub)  
+[Monitoring](pbs/qstat)  
 
 ## Modules
 [Using Modules](modules)  
 
 ## Software
-[Software Wrappers](wrappers)  
+[Software Wrappers](software/wrappers)  
 [Mothur](mothur)  
