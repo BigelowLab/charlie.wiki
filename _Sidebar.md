@@ -11,4 +11,4 @@
 [Mothur](mothur)  
 
 ## Tutorials
-[PBS-Tutorial:-BLAST](PBS-Tutorial:-BLAST)
+[PBS-Tutorial:-BLAST](PBS-Tutorial-BLAST)
