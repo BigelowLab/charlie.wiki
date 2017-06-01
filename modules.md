@@ -9,7 +9,10 @@ There are two main groups of modules on Charlie.
 `$ module use /mod/bigelow`
 
 ## See what's available
-```$ module avail
--------------------------------------------------- /mod/bigelow/ --------------------------------------------------
+```
+$ module avail
+
+--------------------- /mod/bigelow/ ---------------------
 gcc/6.2.0      null           python/3.0     smrt/2.3.0
-metaBAT/0.32.4 openmpi/2.1.1  R/2.15.2       tu```
+metaBAT/0.32.4 openmpi/2.1.1  R/2.15.2       turbomole/7.1
+```
