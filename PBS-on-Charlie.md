@@ -25,7 +25,8 @@ TODO: How to test your code using an interactive job and the devel/debug queues
 TODO: Particularly for interactive sessions
 
 ## View Job Status
-TODO: how to use qstat (including qstat -f, qstat -a). Using `watch qstat` for realtime status
+
+We can monitor how our submitted jobs are progressing by typing `qstat` on the command line. This will generate a table similar to the one below. Here the user vcc is running the submission script script_name three times. In the status (S) column, two jobs are marked with E
 ```
 Job id            Name             User              Time Use S Queue
 ----------------  ---------------- ----------------  -------- - -----
@@ -33,6 +34,8 @@ Job id            Name             User              Time Use S Queue
 791.cfe1          script_name      vcc               00:00:00 E normal          
 792.cfe1          script_name      vcc               00:00:00 R normal 
 ```
+
+TODO: how to use qstat (including qstat -f, qstat -a). Using `watch qstat` for realtime status
 
 ## Delete a Job
 
