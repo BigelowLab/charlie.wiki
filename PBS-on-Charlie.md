@@ -8,7 +8,7 @@ If you are developing new features in a piece of software, or would like to run 
 
 ## Submitting a job from CFE
 
-There are two parts to submitting a job to c1.
+In order to submit a job to the PBS scheduler from cfe, first we will write a submission script. To write your first submission script, create a new file called _submission.sh_ 
 TODO: Basic example of PBS job submitted using BASH script
 include jobID explanation
 
