@@ -27,6 +27,12 @@ TODO: Particularly for interactive sessions
 ## View Job Status
 TODO: how to use qstat (including qstat -f, qstat -a). Using `watch qstat` for realtime status
 
+Job id            Name             User              Time Use S Queue
+----------------  ---------------- ----------------  -------- - -----
+790.cfe1          script_name      vcc               00:00:00 E normal          
+791.cfe1          script_name      vcc               00:00:00 E normal          
+792.cfe1          script_name      vcc               00:00:00 R normal 
+
 ## Delete a Job
 
 Deleting a jobs using PBS is easy. Simply type the command `qdel <job ID>` into the command line while logged in on cfe. For instance, if we were to delete the submission.sh job submission from above, the command would be `qdel 787.cfe1`.
