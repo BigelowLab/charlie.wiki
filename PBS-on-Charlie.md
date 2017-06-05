@@ -3,7 +3,11 @@
 ## CFE vs C1
 TODO: What is the difference between cfe and c1 (i.e. which do you submit jobs from and which runs the jobs? Can you run jobs on cfe?)
 
+Charlie is Bigelow’s High Performance Computer (HPC), cfe is the front end of Charlie and c1 is one of machines that is part of Charlie. The front end is the space that someone looking to use Charlie would log-in on to request time and resources for their particular job.     
+
 ## Submitting a job from CFE
+
+There are two parts to submitting a job to c1.
 TODO: Basic example of PBS job submitted using BASH script
 include jobID explanation
 
