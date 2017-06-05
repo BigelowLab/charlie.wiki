@@ -13,9 +13,8 @@ In order to submit a job to the PBS scheduler from cfe, first we will write a su
 Once you have completed your submission.sh script, and saved it in your home directory on cfe, then simply type the command
 `qsub submission.sh` on the command line.
 
+If everything has worked correctly PBS will print the jobID tag to your terminal screen. It is important to remember the jobID since without it you will not be able to access the job if you need to modify parameters, check its status or delete it.
 
-TODO: Basic example of PBS job submitted using BASH script
-include jobID explanation
 
 ## Interactive Jobs
 TODO: How to test your code using an interactive job and the devel/debug queues
