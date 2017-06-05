@@ -19,7 +19,11 @@ If everything has worked correctly PBS will print the jobID tag to your terminal
 For example, when we type `qsub submission.sh` on the command line, PBS prints `787.cfe1`, so our jobID is 787.cfe1.
 
 ## Interactive Jobs
-TODO: How to test your code using an interactive job and the devel/debug queues
+
+Interactive jobs allow the user to input additional information to the program for the purpose of debugging or new feature development. An interactive job can be created by typing `qsub -I submission.sh` on the command line. 
+
+The develop/debugging queues can be employed to further aid in the development process.
+
 
 ## Modify job Parameters
 TODO: Particularly for interactive sessions
