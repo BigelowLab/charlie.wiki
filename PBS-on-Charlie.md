@@ -19,13 +19,13 @@ If everything has worked correctly PBS will print the jobID tag to your terminal
 ## Interactive Jobs
 TODO: How to test your code using an interactive job and the devel/debug queues
 
-## Modify job parameters
+## Modify job Parameters
 TODO: Particularly for interactive sessions
 
-## View job status
+## View Job Status
 TODO: how to use qstat (including qstat -f, qstat -a). Using `watch qstat` for realtime status
 
-## Delete a job
+## Delete a Job
 
 Deleting a jobs using PBS is easy. Simply type the command `qdel <job ID>` into the command line while logged in on cfe.
 
