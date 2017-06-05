@@ -18,5 +18,5 @@ TODO: how to use qstat (including qstat -f, qstat -a). Using `watch qstat` for r
 ## Delete a job
 TODO: how to delete job
 
-OTHER TODO's:
+## OTHER TODO's:
  - Create example BASH scripts for submitting jobs, submitting multiple jobs using loops, etc. These should be well commented (i.e. a comment for almost every line of code) so that they are self explanatory.
