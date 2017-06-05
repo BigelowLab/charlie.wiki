@@ -2,9 +2,7 @@
 
 ## CFE vs C1
 
-Charlie is Bigelow’s High Performance Computer, cfe is the front end of Charlie, and c1 is one of machines that is part of Charlie. The front end is the space that someone looking to use Charlie would log-in on to request time and resources for their particular job. Then PBS, a job scheduling software, will direct the job to the appropriate machine to be run. In this way we can submit jobs from cfe to be run on c1 and we never log-on to c1 directly. Not logging on to c1 to submit jobs directly is a good thing, because we can much more efficiently schedule computing resources using PBS and submitting jobs from cfe.
-
-If you are developing new features in a piece of software, or would like to run a quick test, you do not necessarily need to submit a job to run on c1, you could run the job directly on cfe.   
+Charlie is Bigelow’s High Performance Computer, cfe is the front end of Charlie, and c1 is one of machines that is part of Charlie. The front end is the space that someone looking to use Charlie would log-in on to request time and resources for their particular job. Then PBS, a job scheduling software, will direct the job to the appropriate machine to be run. In this way we can submit jobs from cfe to be run on c1 and we never log-on to c1 directly. Not logging on to c1 to submit jobs directly is a good thing, because we can much more efficiently schedule computing resources using PBS and submitting jobs from cfe. In short, we will only use cfe as a log-in and file management platform, all jobs must be sent to c1 to be run.   
 
 ## Submitting a job from CFE
 
@@ -18,7 +16,7 @@ If everything has worked correctly PBS will print the jobID tag to your terminal
 
 For example, when we type `qsub submission.sh` on the command line, PBS prints `787.cfe1`, so our jobID is 787.cfe1.
 
-## Interactive Jobs
+## Interactive Jobs (for development and debugging)
 
 Interactive jobs allow the user to input additional information to the program for the purpose of debugging or new feature development. An interactive job can be created by typing `qsub -I submission.sh` on the command line. 
 
