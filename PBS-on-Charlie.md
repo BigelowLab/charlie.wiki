@@ -8,7 +8,7 @@ If you are developing new features in a piece of software, or would like to run 
 
 ## Submitting a job from CFE
 
-In order to submit a job to the PBS scheduler from cfe, first we will write a submission script, for example our submission score. To write your first submission script, create a new file called _submission.sh_. 
+In order to submit a job to the PBS scheduler from cfe, first we will write a submission script. To write your first submission script, create a new file called _submission.sh_ and follow the steps outlined in the **Submission Script Guidelines** section. 
 
 
 TODO: Basic example of PBS job submitted using BASH script
@@ -27,5 +27,5 @@ TODO: how to use qstat (including qstat -f, qstat -a). Using `watch qstat` for r
 
 `qdel <job ID>`
 
-## OTHER TODO's:
+## Submission Script Guidelines:
  - Create example BASH scripts for submitting jobs, submitting multiple jobs using loops, etc. These should be well commented (i.e. a comment for almost every line of code) so that they are self explanatory.
