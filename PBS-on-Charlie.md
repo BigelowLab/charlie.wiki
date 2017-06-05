@@ -5,6 +5,7 @@ TODO: What is the difference between cfe and c1 (i.e. which do you submit jobs f
 
 ## Submitting a job from CFE
 TODO: Basic example of PBS job submitted using BASH script
+include jobID explanation
 
 ## Interactive Jobs
 TODO: How to test your code using an interactive job and the devel/debug queues
