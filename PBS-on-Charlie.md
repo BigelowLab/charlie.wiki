@@ -10,6 +10,9 @@ If you are developing new features in a piece of software, or would like to run 
 
 In order to submit a job to the PBS scheduler from cfe, first we will write a submission script. To write your first submission script, create a new file called _submission.sh_ and follow the steps outlined in the **Submission Script Guidelines** section. 
 
+Once you have completed your submission.sh script, and saved it in your home directory on cfe, then simply type the command
+`qsub submission.sh` on the command line.
+
 
 TODO: Basic example of PBS job submitted using BASH script
 include jobID explanation
