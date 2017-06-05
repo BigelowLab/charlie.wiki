@@ -2,7 +2,7 @@
 
 ## CFE vs C1
 
-Charlie is Bigelow’s High Performance Computer, cfe is the front end of Charlie, and c1 is one of machines that is part of Charlie. The front end is the space that someone looking to use Charlie would log-in on to request time and resources for their particular job. Then PBS, a job scheduling software, will direct the job to the appropriate machine to be run. In this way we can submit jobs from cfe to be run on c1 and we never log-on to c1 directly. Not logging on to c1 to submit jobs directly is a good thing, because we can much more efficiently schedule computing resources using PBS and submitting jobs from cfe. In short, we will only use cfe as a log-in and file management platform, all jobs must be sent to c1 to be run.   
+Charlie is Bigelow’s High Performance Computer, cfe is the front end of Charlie, and c1 is one of machines that is part of Charlie. The front end is the space that someone looking to use Charlie would log-in on to request time and resources for their particular job. Then PBS, a job scheduling software, will direct the job to the appropriate machine to be run. In this way we can submit jobs from cfe to be run on c1 and we never log-on to c1 directly. Not logging on to c1 to submit jobs directly is a good thing, because we can much more efficiently schedule computing resources using PBS and submitting jobs from cfe. In short, we will only use cfe as a log-in and file management platform, all jobs must be sent to c1 through the scheduler to be run.   
 
 ## Submitting a job from CFE
 
@@ -18,9 +18,9 @@ For example, when we type `qsub submission.sh` on the command line, PBS prints `
 
 ## Interactive Jobs (for development and debugging)
 
-Interactive jobs allow the user to input additional information to the program for the purpose of debugging or new feature development. An interactive job can be created by typing `qsub -I submission.sh` on the command line. 
+Interactive jobs allow the user to log on to c1 for the purpose of debugging or new feature development. An interactive job can be created by typing `qsub -I submission.sh` on the command line. 
 
-The develop/debugging queues can be employed to further aid in the development process.
+The develop/debugging queues can be employed to further aid in the development process. To get onto a debugging queue you can
 
 
 ## Modify job Parameters
@@ -37,7 +37,7 @@ Job id            Name             User              Time Use S Queue
 792.cfe1          script_name      vcc               00:00:00 R normal 
 ```
 
-TODO: how to use qstat (including qstat -f, qstat -a). Using `watch qstat` for realtime status
+TODO: how to use qstat (qstat -a). Using `watch qstat` for realtime status
 
 ## Delete a Job
 
