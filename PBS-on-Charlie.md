@@ -16,7 +16,7 @@ Once you have completed your submission.sh script, and saved it in your home dir
 If everything has worked correctly PBS will print the jobID tag to your terminal screen. It is important to remember the jobID since without it you will not be able to access the job if you need to modify parameters, check its status or delete it.
 
 
-For example, when we type `qsub submission.sh` on the command line, PBS returns `787.cfe1`, so our jobID is 787.cfe1.
+For example, when we type `qsub submission.sh` on the command line, PBS prints `787.cfe1`, so our jobID is 787.cfe1.
 
 ## Interactive Jobs
 TODO: How to test your code using an interactive job and the devel/debug queues
@@ -29,7 +29,7 @@ TODO: how to use qstat (including qstat -f, qstat -a). Using `watch qstat` for r
 
 ## Delete a Job
 
-Deleting a jobs using PBS is easy. Simply type the command `qdel <job ID>` into the command line while logged in on cfe.
+Deleting a jobs using PBS is easy. Simply type the command `qdel <job ID>` into the command line while logged in on cfe. For instance, if we were to delete the submission.sh job submission from above, the command would be `qdel 787.cfe1`.
 
 ## Submission Script Guidelines:
  - Create example BASH scripts for submitting jobs, submitting multiple jobs using loops, etc. These should be well commented (i.e. a comment for almost every line of code) so that they are self explanatory.
