@@ -16,6 +16,8 @@ Once you have completed your submission.sh script, and saved it in your home dir
 If everything has worked correctly PBS will print the jobID tag to your terminal screen. It is important to remember the jobID since without it you will not be able to access the job if you need to modify parameters, check its status or delete it.
 
 
+For example, when we type `qsub submission.sh` on the command line, PBS returns `787.cfe1`, so our jobID is 787.cfe1.
+
 ## Interactive Jobs
 TODO: How to test your code using an interactive job and the devel/debug queues
 
