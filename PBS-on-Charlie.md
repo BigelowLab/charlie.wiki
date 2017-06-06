@@ -68,7 +68,8 @@ Interactive jobs allow the user to log on to c1 via a scheduled session for the 
 
 The above script requests a session on c1 lasting 1 hour and using 1 cpu. For most jobs a single cpu will be sufficient, unless working with parallel programs. In this way, after 1 hour, our session will close automatically. The final line in our submission script `#PBS -q devel` tells PBS which queue we would like to use. When using an interactive session the devel queue is the best queue to use because this queue makes sure that the job will be run right away so we can get our test results as fast as possible.
 
-Additionally we do not need to use a submission script for starting an interactive session. We may type the information necessary to start a session directly into the command line as follows: `sub -I -l walltime=1:00:00 -l select=1:ncpus=1 -q devel`
+Additionally we do not need to use a submission script for starting an interactive session. We may type the information necessary to start a session directly into the command line as follows: `qsub -I -l walltime=1:00:00 -l select=1:ncpus=1 -q level`. This command will produce the same results as described above. 
+
 TODO: modify job parameters in an interactive session
 
 ## Submission Script Guidelines:
