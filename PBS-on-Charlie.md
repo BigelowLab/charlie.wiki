@@ -18,6 +18,36 @@ If everything has worked correctly PBS will print the jobID tag to your terminal
 
 For example, when we type `qsub submission.sh` on the command line, PBS prints `787.cfe1`, so our jobID is 787.cfe1.
 
+The script below is an example format of a basic submission script:
+```
+#!/bin/bash                                                                     
+
+## set name of script                                                           
+
+#PBS -N script_name                                                             
+
+#PBS -V                                                                         
+#PBS -q route                                                                   
+
+## give job 10 minutes, with 1 cpu and 400 MB of memory                         
+
+#PBS -l walltime=00:10:00                                                       
+#PBS -l select=1:ncpus=1                                                        
+#PBS -l mem=400mb                                                               
+
+## output files placed in output directory                                      
+
+#PBS -e "$PWD"/output                                                           
+#PBS -o "$PWD"/output                                                           
+
+
+## jobs to submit                                                               
+echo start
+/bin/sleep 10
+echo finished
+```
+
+
 ## View Job Status
 
 We can monitor how our submitted jobs are progressing by typing `qstat` on the command line. This will generate a table similar to the one below. Here the user vcc is running the submission script script_name four times. In the status (S) column, two jobs are marked with E, meaning that the job has finished. The third job, 792.cfe1, is marked with R, indicating that it is running, while the fourth job marked Q is waiting to be run in the normal Queue.  
