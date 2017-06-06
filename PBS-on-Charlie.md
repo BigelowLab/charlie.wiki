@@ -23,24 +23,23 @@ The script below is an example format of a basic submission script:
 #!/bin/bash                                                                     
 
 ## set name of script                                                           
-
 #PBS -N script_name                                                             
 
-## set the environment and queue 
+## send the environment variables with job 
+#PBS -V
 
-#PBS -V                                                                         
+## set the queue                                                                          
 #PBS -q route                                                                   
 
-## give job 10 minutes, with 1 cpu and 400 MB of memory                         
+## give job 10 minutes                        
+#PBS -l walltime=00:10:00 
 
-#PBS -l walltime=00:10:00                                                       
+## use one compute node and one cpu (this will default to use 2gb of memory)                                                      
 #PBS -l select=1:ncpus=1                                                        
-#PBS -l mem=400mb                                                               
-
-## output files placed in output directory                                      
-
-#PBS -e "$PWD"/output                                                           
-#PBS -o "$PWD"/output                                                           
+                                                              
+## output files placed in output directory in the user vcc’s home directory                                     
+#PBS -e /home/vcc/output                                                           
+#PBS -o /home/vcc/output                                                          
 
 
 ## jobs to submit                                                               
@@ -49,7 +48,9 @@ echo start
 echo finished
 ```
 
-The script creates a new job named script_name that has access to 1 cpu for 10 minutes and can use up to 400 MB of memory. The PBS directive `#PBS -l mem=400mb` is optional. If you exclude this line from your script, then the default value will give 2 GB of memory for your task. The script writes the job output and errors to the directory output in the users home directory. Then we see that the script submits a very simple job which writes start to the output, then waits and prints finished to the output. 
+The script creates a new job named script_name that has access to 1 cpu for 10 minutes and can use up to 2 GB of memory, which is the default setting. The PBS directive `#PBS -l mem=400mb` is optional. If you exclude this line from your script, then the default value will give 2 GB of memory for your task. The script writes the job output and errors to the directory output in the users home directory. Then we see that the script submits a very simple job which writes start to the output, then waits and prints finished to the output. 
+
+Managing output and error files will be important for the user. Before submitting this script you should change vcc to your username and create an output directory in your home directory by typing the command `mkdir output` on the command line.
 
 ## View Job Status
 
@@ -103,7 +104,13 @@ The above script requests a session on c1 lasting 1 hour and using 1 cpu. For mo
 
 Additionally we do not need to use a submission script for starting an interactive session. We may type the information necessary to start a session directly into the command line as follows: `qsub -I -l walltime=1:00:00 -l select=1:ncpus=1 -q level`. This command will produce the same results as described above. 
 
-TODO: modify job parameters in an interactive session
+Once an interactive job has been submitted, PBS will print: 
+```
+qsub: waiting for job <Job ID> to start
+qsub: job <Job ID> ready
+```
+Once PBS prints that the job is ready, its status is R, and thus it will not be possible to adjust the amount of time of the session. To end an interactive session, simply type `exit` on the command line. Once you begin an interactive job
+
 
 ## Submission Script Guidelines:
  - Create example BASH scripts for submitting jobs, submitting multiple jobs using loops, etc. These should be well commented (i.e. a comment for almost every line of code) so that they are self explanatory.
