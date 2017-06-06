@@ -18,7 +18,7 @@ For example, when we type `qsub submission.sh` on the command line, PBS prints `
 
 ## Interactive Jobs (for development and debugging)
 
-Interactive jobs allow the user to log on to c1 for the purpose of debugging or new feature development. An interactive job can be created by typing `qsub -I submission.sh` on the command line. 
+Interactive jobs allow the user to log on to c1 for the purpose of debugging or new feature development. An interactive job can be created by typing `qsub -I submission.sh` on the command line. This submission.sh script will be different than the ones used above in that it will only contain PBS directives 
 
 The develop/debugging queues can be employed to further aid in the development process. To get onto a debugging queue you can
 
