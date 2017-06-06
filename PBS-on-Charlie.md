@@ -48,9 +48,9 @@ echo start
 echo finished
 ```
 
-The script creates a new job named script_name that has access to 1 cpu for 10 minutes and can use up to 2 GB of memory, which is the default setting. The PBS directive `#PBS -l mem=400mb` is optional. If you exclude this line from your script, then the default value will give 2 GB of memory for your task. The script writes the job output and errors to the directory output in the users home directory. Then we see that the script submits a very simple job which writes start to the output, then waits and prints finished to the output. 
+The script creates a new job named script_name that has access to 1 cpu for 10 minutes and can use up to 2 GB of memory, which is the default setting for memory on a single compute node. The PBS directive `#PBS -l select=1:ncpus=1` could be changed to `#PBS -l mem=400mb,ncpus=1` if a user for instance wanted to specify more or less memory.  The script writes then the job output and errors to a directory called output in the users home directory. Then we see that the script submits a very simple job in which it writes start to the output, then waits and writes finished to the output file. 
 
-Managing output and error files will be important for the user. Before submitting this script you should change vcc to your username and create an output directory in your home directory by typing the command `mkdir output` on the command line.
+Managing output and error files will be important for the user. Before submitting this script you should change vcc to your username so that output and error files end up in your home directory. Then create an output directory in your home directory by typing the command `mkdir output` on the command line.
 
 ## View Job Status
 
@@ -109,7 +109,7 @@ Once an interactive job has been submitted, PBS will print:
 qsub: waiting for job <Job ID> to start
 qsub: job <Job ID> ready
 ```
-Once PBS prints that the job is ready, its status is R, and thus it will not be possible to adjust the amount of time of the session. To end an interactive session, simply type `exit` on the command line. Once you begin an interactive job
+Once PBS prints that the job is ready, its status is R, and thus it will not be possible to adjust the amount of time of the session. To end an interactive session, simply type `exit` on the command line.
 
 
 ## Submission Script Guidelines:
