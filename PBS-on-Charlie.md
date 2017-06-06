@@ -116,4 +116,6 @@ Once PBS prints that the job is ready, its status is R, and thus it will not be 
 
 
 ## Submission Script Guidelines:
- - Create example BASH scripts for submitting jobs, submitting multiple jobs using loops, etc. These should be well commented (i.e. a comment for almost every line of code) so that they are self explanatory.
+ - Example Basic Submission Script 
+- Multiple Jobs At Once Basic Submission Script I
+- Multiple Jobs At Once Basic Submission Script II
