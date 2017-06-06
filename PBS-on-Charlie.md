@@ -30,12 +30,26 @@ Job id            Name             User              Time Use S Queue
 793.cfe1          script_name      vcc               00:00:00 Q normal 
 ```
 
-TODO: how to use qstat (qstat -a). Using `watch qstat` for realtime status
+The simple `qstat`command above provides useful basic information about the status and time used for each job submitted. More detailed information is provided with the command `qstat -a `:
+
+```
+cfe1: 
+                                                            Req'd  Req'd   Elap
+Job ID          Username Queue    Jobname            SessID NDS TSK Memory Time  S Time
+--------------- -------- -------- ------------       ------ --- --- ------ ----- - -----
+790.cfe1        vcc      normal    script_name        6022   1   1    2gb 00:10  E 00:00
+791.cfe1        vcc      normal    script_name        6023   1   1    2gb 00:10  E 00:00
+792.cfe1        vcc      normal    script_name        6024   1   1    2gb 00:10  R 00:00
+793.cfe1        vcc      normal    script_name        6025   1   1    2gb 00:10  Q 00:00
+```
+
 
 ## Modify job Parameters
 
+Most of the job parameters can be modified while the job is waiting in the queue to be run. Once the jobs is running, however, we will only be able to decrease the amount of wall time for the job. 
 
-TODO:interactive sessions
+
+
 
 ## Delete a Job
 
@@ -53,6 +67,8 @@ Interactive jobs allow the user to log on to c1 via a scheduled session for the 
 ```
 
 The above script requests a session on c1 lasting 1 hour and using 1 cpu. For most jobs a single cpu will be sufficient, unless working with parallel programs. In this way, after 1 hour, our session will close automatically. The final line in our submission script `#PBS -q devel` tells PBS which queue we would like to use. When using an interactive session the devel queue is the best queue to use because this queue makes sure that the job will be run right away so we can get our test results as fast as possible.
+
+TODO: modify job parameters in an interactive session
 
 ## Submission Script Guidelines:
  - Create example BASH scripts for submitting jobs, submitting multiple jobs using loops, etc. These should be well commented (i.e. a comment for almost every line of code) so that they are self explanatory.
