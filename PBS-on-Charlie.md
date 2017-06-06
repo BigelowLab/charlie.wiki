@@ -25,7 +25,7 @@ Interactive jobs allow the user to log on to c1 via a scheduled session for the 
 ```
 #!/bin/sh
 #PBS -l walltime=1:00:00 
-#PBS -lselect=1:ncpus=1
+#PBS -l select=1:ncpus=1
 #PBS -q debug
 ```
 
