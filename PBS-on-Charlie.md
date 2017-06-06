@@ -18,6 +18,29 @@ If everything has worked correctly PBS will print the jobID tag to your terminal
 
 For example, when we type `qsub submission.sh` on the command line, PBS prints `787.cfe1`, so our jobID is 787.cfe1.
 
+## View Job Status
+
+We can monitor how our submitted jobs are progressing by typing `qstat` on the command line. This will generate a table similar to the one below. Here the user vcc is running the submission script script_name four times. In the status (S) column, two jobs are marked with E, meaning that the job has finished. The third job, 792.cfe1, is marked with R, indicating that it is running, while the fourth job marked Q is waiting to be run in the normal Queue.  
+```
+Job id            Name             User              Time Use S Queue
+----------------  ---------------- ----------------  -------- - -----
+790.cfe1          script_name      vcc               00:00:00 E normal          
+791.cfe1          script_name      vcc               00:00:00 E normal          
+792.cfe1          script_name      vcc               00:00:00 R normal 
+793.cfe1          script_name      vcc               00:00:00 Q normal 
+```
+
+TODO: how to use qstat (qstat -a). Using `watch qstat` for realtime status
+
+## Modify job Parameters
+
+
+TODO:interactive sessions
+
+## Delete a Job
+
+Deleting a jobs using PBS is easy. Simply type the command `qdel <job ID>` into the command line while logged in on cfe. For instance, if we were to delete the submission.sh job submission from above, the command would be `qdel 787.cfe1`.
+
 ## Interactive Jobs (for development and debugging)
 
 Interactive jobs allow the user to log on to c1 via a scheduled session for the purpose of debugging or new feature development. An interactive job can be created by typing `qsub -I submission.sh` on the command line. This submission.sh script will be different than the ones used above in that it will only contain PBS directives, leaving out any code that refers to jobs that you would like to test. A PBS directive starts with a # symbol followed by commands that tell PBS how much time and resources to allow you to use on Charlie. An example submission script for an interactive session is shown below:
@@ -30,27 +53,6 @@ Interactive jobs allow the user to log on to c1 via a scheduled session for the 
 ```
 
 The above script requests a session on c1 lasting 1 hour and using 1 cpu. For most jobs a single cpu will be sufficient, unless working with parallel programs. In this way, after 1 hour, our session will close automatically. The final line in our submission script `#PBS -q devel` tells PBS which queue we would like to use. When using an interactive session the devel queue is the best queue to use because this queue makes sure that the job will be run right away so we can get our test results as fast as possible.
-
- 
-## Modify job Parameters
-TODO: Particularly for interactive sessions
-
-## View Job Status
-
-We can monitor how our submitted jobs are progressing by typing `qstat` on the command line. This will generate a table similar to the one below. Here the user vcc is running the submission script script_name three times. In the status (S) column, two jobs are marked with E
-```
-Job id            Name             User              Time Use S Queue
-----------------  ---------------- ----------------  -------- - -----
-790.cfe1          script_name      vcc               00:00:00 E normal          
-791.cfe1          script_name      vcc               00:00:00 E normal          
-792.cfe1          script_name      vcc               00:00:00 R normal 
-```
-
-TODO: how to use qstat (qstat -a). Using `watch qstat` for realtime status
-
-## Delete a Job
-
-Deleting a jobs using PBS is easy. Simply type the command `qdel <job ID>` into the command line while logged in on cfe. For instance, if we were to delete the submission.sh job submission from above, the command would be `qdel 787.cfe1`.
 
 ## Submission Script Guidelines:
  - Create example BASH scripts for submitting jobs, submitting multiple jobs using loops, etc. These should be well commented (i.e. a comment for almost every line of code) so that they are self explanatory.
