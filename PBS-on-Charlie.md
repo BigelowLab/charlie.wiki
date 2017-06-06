@@ -26,12 +26,12 @@ Interactive jobs allow the user to log on to c1 via a scheduled session for the 
 #!/bin/sh
 #PBS -l walltime=1:00:00 
 #PBS -l select=1:ncpus=1
-#PBS -q debug
+#PBS -q devel
 ```
 
-The above script requests a session on c1 lasting 1 hour and using 1 cpu. For most jobs a single cpu will be sufficient, unless working with parallel programs. In this way, after 1 hour, our session will close automatically. The final line in our submission script `#PBS -q debug` tells PBS which queue we would like to use. When using an interactive session there are two possible queues that a user might want to use. The debug queue is good for testing new code and has a maximum job wall time of 1 hour. The develop queue, which someone might use if they are testing something larger like a new feature has a maximum job wall time of 8 hours, and can be accessed by changing the command in the last line to `#PBS -q devel`.
+The above script requests a session on c1 lasting 1 hour and using 1 cpu. For most jobs a single cpu will be sufficient, unless working with parallel programs. In this way, after 1 hour, our session will close automatically. The final line in our submission script `#PBS -q devel` tells PBS which queue we would like to use. When using an interactive session the devel queue is the best queue to use because this queue makes sure that the job will be run right away so we can get the results of our test as fast as possible.
 
-
+ 
 ## Modify job Parameters
 TODO: Particularly for interactive sessions
 
