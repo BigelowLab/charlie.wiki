@@ -28,7 +28,7 @@ Interactive jobs allow the user to log on to c1 via a scheduled session for the 
 #PBS -lselect=1:ncpus=1
 ```
 
-The above script requests a session on c1 lasting 1 hour and using 1 cpu. Typically for most jobs a single cpu will be sufficient, unless working with parallel programs. In this way, after 1 hour, our session will close automatically.
+The above script requests a session on c1 lasting 1 hour and using 1 cpu. For most jobs a single cpu will be sufficient, unless working with parallel programs. In this way, after 1 hour, our session will close automatically.
  
 The develop/debugging queues can be employed to further aid in the development process. To get onto a debugging queue you can
 
