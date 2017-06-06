@@ -26,6 +26,7 @@ Interactive jobs allow the user to log on to c1 via a scheduled session for the 
 #!/bin/sh
 #PBS -l walltime=1:00:00 
 #PBS -lselect=1:ncpus=1
+#PBS -q debug
 ```
 
 The above script requests a session on c1 lasting 1 hour and using 1 cpu. For most jobs a single cpu will be sufficient, unless working with parallel programs. In this way, after 1 hour, our session will close automatically.
