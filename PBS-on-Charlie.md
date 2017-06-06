@@ -83,7 +83,7 @@ Job ID          Username Queue    Jobname            SessID NDS TSK Memory Time 
 Most of the job parameters can be modified while the job is waiting in the queue to be run. Once the jobs is running, however, we will only be able to decrease the amount of wall time for the job. 
 
 For example we could increase the wall time of job 793.cfe1 since it is still in the queue:
-`qalter -l walltime=20:00  793`, so the basic format of a command to alter a job parameter is `qalter <PBS directive> <JobID>`
+`qalter -l walltime=20:00  793`, so the basic format of a command to alter a job parameter is `qalter <PBS command> <JobID>`. A PBS command is similar to a PBS directive, the only difference is that we will exclude the #PBS preface that is part of the directive in the command form. In this way we can easily change any of the job parameters that we set in the script with PBS directives, using the `qalter` command followed by a PBS command. For example, in the example submission script we name the job _script_name_
 
 
 ## Delete a Job
