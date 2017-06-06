@@ -28,6 +28,7 @@ Interactive jobs allow the user to log on to c1 via a scheduled session for the 
 #PBS -l select=mem=400mb  
 ```
 
+The above script requests a session on c1 lasting 1 hour and using a 400 MB chunk of memory. In this way, after 1 hour, our session will close automatically, or if we use more than 400 MB of memory. 
 The develop/debugging queues can be employed to further aid in the development process. To get onto a debugging queue you can
 
 
