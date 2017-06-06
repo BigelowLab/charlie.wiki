@@ -82,7 +82,8 @@ Job ID          Username Queue    Jobname            SessID NDS TSK Memory Time 
 
 Most of the job parameters can be modified while the job is waiting in the queue to be run. Once the jobs is running, however, we will only be able to decrease the amount of wall time for the job. 
 
-
+For example we could increase the wall time of job 793.cfe1 since it is still in the queue:
+`qalter -l walltime=20:00  793`
 
 
 ## Delete a Job
