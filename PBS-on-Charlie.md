@@ -26,6 +26,8 @@ The script below is an example format of a basic submission script:
 
 #PBS -N script_name                                                             
 
+## set the environment and queue 
+
 #PBS -V                                                                         
 #PBS -q route                                                                   
 
@@ -47,6 +49,7 @@ echo start
 echo finished
 ```
 
+The script creates a new job named script_name that has access to 1 cpu for 10 minutes and can use up to 400 MB of memory. The PBS directive `#PBS -l mem=400mb` is optional. If you exclude this line from your script, then the default value will give 2 GB of memory for your task. The script writes the job output and errors to the directory output in the users home directory. Then we see that the script submits a very simple job which writes start to the output, then waits and prints finished to the output. 
 
 ## View Job Status
 
