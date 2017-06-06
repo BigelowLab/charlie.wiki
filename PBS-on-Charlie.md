@@ -116,6 +116,6 @@ Once PBS prints that the job is ready, its status is R, and thus it will not be 
 
 
 ## Submission Script Guidelines:
- - Example Basic Submission Script 
+ - [Example Basic Submission Script](https://github.com/BigelowLab/charlie/blob/master/Examples/basic_submission.sh)
 - Multiple Jobs At Once Basic Submission Script I
 - Multiple Jobs At Once Basic Submission Script II
