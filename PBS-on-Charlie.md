@@ -141,3 +141,4 @@ You can add additional PBS directives in your script to allow for an email to be
 ## Submission Script Guidelines:
  - [Example Basic Submission Script](https://github.com/BigelowLab/charlie/blob/master/Examples/basic_submission.sh)
 - [Submit Multiple Jobs Using Arrays](https://github.com/BigelowLab/charlie/blob/master/Examples/multiple_jobs.sh)
+- [Submission Script with Email Notifications](https://github.com/BigelowLab/charlie/blob/master/Examples/email_example.sh)
