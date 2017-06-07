@@ -8,7 +8,7 @@ charlie (n) 1. _(british)_ Fool. 2. (n) a communications code word for the lette
 * **cdata:** SGI NetApp storage cluster on c2  
 
 ## PBS Pro  
-[PBS on Charlie](PBS on Charlie)  
+[PBS on Charlie ](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie)
 [Queues](queues)
  
 ## Modules
