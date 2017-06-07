@@ -9,6 +9,7 @@
 - [Delete a Job](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#delete-a-job)
 - [Submitting the Same Job Multiple Times](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#submitting-the-same-job-multiple-times)
 - [Using Interactive Jobs](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#interactive-jobs-for-development-and-debugging)
+- [Setting Email Notifications](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#setting-email-notifications)
 - 
 ## CFE vs C1
 
