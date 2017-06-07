@@ -4,6 +4,7 @@
 
 - [CFE vs C1](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#cfe-vs-c1)
 - [Submitting a Job from CFE](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#submitting-a-job-from-cfe)
+- [View Job Status](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#view-job-status)
 - 
 
 ## CFE vs C1
