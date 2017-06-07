@@ -1,5 +1,5 @@
 ## PBS Pro 
-[PBS on Charlie](qsub)  
+[PBS on Charlie](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie)  
 [Queues](queues) 
 
 ## Modules
