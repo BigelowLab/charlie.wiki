@@ -2,7 +2,9 @@
 
 ## Table of Contents
 
--[CFE vs C1](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#cfe-vs-c1)
+- [CFE vs C1](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#cfe-vs-c1)
+- [Submitting a Job from CFE](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#submitting-a-job-from-cfe)
+- 
 
 ## CFE vs C1
 
