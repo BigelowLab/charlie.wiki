@@ -7,9 +7,9 @@ charlie (n) 1. _(british)_ Fool. 2. (n) a communications code word for the lette
 * **c2:** UV300 - 128 cores (Intel Xeon E7-4850, 2.1GHz (2.80GHz turbo), 30MB cache, 16 cores, 32 threads)  
 * **cdata:** SGI NetApp storage cluster on c2  
 
-## PBS Pro
-[Queues](queues)  
+## PBS Pro  
 [PBS on Charile](qsub)  
+[Queues](queues)
  
 ## Modules
 [Using Modules](modules)  
