@@ -92,6 +92,11 @@ In the event that our job status is R, then we may decrease the wall time of our
 
 Deleting a jobs using PBS is easy. Simply type the command `qdel <job ID>` into the command line while logged in on cfe. For instance, if we were to delete the submission.sh job submission from above, the command would be `qdel 787.cfe1`.
 
+## Submitting the Same Job Multiple Times
+
+Often it is necessary to run the same job multiple times using either different input files or different parameters. If each job under the different input files or parameters will require the same maximum wall time and number of compute resources, then an efficient way to submit your jobs is to use a job array. 
+ 
+
 ## Interactive Jobs (for development and debugging)
 
 Interactive jobs allow the user to log on to c1 via a scheduled session for the purpose of debugging or new feature development. An interactive job can be created by typing `qsub -I submission.sh` on the command line. This submission.sh script will be different than the ones used above in that it will only contain PBS directives, leaving out any code that refers to jobs that you would like to test. A PBS directive starts with a # symbol followed by commands that tell PBS how much time and resources to allow you to use on Charlie. An example submission script for an interactive session is shown below:
