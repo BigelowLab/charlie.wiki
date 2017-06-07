@@ -7,6 +7,8 @@
 - [View Job Status](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#view-job-status)
 - [Modify Job Parameters](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#modify-job-parameters)
 - [Delete a Job](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#delete-a-job)
+- [Submitting the Same Job Multiple Times](https://github.com/BigelowLab/charlie/wiki/PBS-on-Charlie#submitting-the-same-job-multiple-times)
+- 
 
 ## CFE vs C1
 
