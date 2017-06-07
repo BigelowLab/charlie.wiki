@@ -9,9 +9,8 @@ charlie (n) 1. _(british)_ Fool. 2. (n) a communications code word for the lette
 
 ## PBS Pro
 [Queues](queues)  
-[Submitting Jobs](qsub)  
-[Monitoring](qstat)  
-
+[PBS on Charile](qsub)  
+ 
 ## Modules
 [Using Modules](modules)  
 
