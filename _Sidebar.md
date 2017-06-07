@@ -1,7 +1,6 @@
-## PBS Pro
-[Queues](queues)  
-[Submitting Jobs](qsub)  
-[Monitoring](qstat)  
+## PBS Pro 
+[PBS on Charlie](qsub)  
+[Queues](queues) 
 
 ## Modules
 [Using Modules](modules)  
