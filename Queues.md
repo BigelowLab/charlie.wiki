@@ -11,12 +11,12 @@ Routing queues automatically put your job into the appropriate queue based on th
 
 
 ## General Queues
-| **Queue** | **Walltime** | **Host** | **CPU** | **Memory** | **Jobs** |
+| **Queue** | **Walltime** | **Host** | **CPU** | **Memory (default)** | **Jobs** |
 |--|--|--|--|--|--|
-| short | 3h | c1 |
-| normal | 5h | c1 |
-| long | 24h | c1 |
-| xlong | 7d | c1 |
+| short | 3h | c1 | | (2GB)
+| normal | 5h | c1 | | (2GB)
+| long | 24h | c1 | | (2GB)
+| xlong | 7d | c1 | | (2GB)
 | debug | 1h | c1 | 4 | 2 | 1 running |
 | devel | 8h | c1 | 8 | 8 | 1 queued/running |
 
