@@ -46,7 +46,7 @@ The script below is an example format of a basic submission script:
 #PBS -l walltime=00:10:00 
 
 ## use one compute node and one cpu (this will default to use 2gb of memory)                                                      
-#PBS -l select=1:ncpus=1                                                        
+#PBS -l select=1:ncpus=1:mem=10GB    
                                                               
 ## output files placed in output directory in the user vcc’s home directory                                     
 #PBS -e /home/vcc/output                                                           
