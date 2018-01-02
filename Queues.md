@@ -17,14 +17,14 @@ Routing queues automatically put your job into the appropriate queue based on th
 | normal | 5h | c1 | | (2GB)
 | long | 24h | c1 | | (2GB)
 | xlong | 7d | c1 | | (2GB)
-| debug | 1h | c1 | 4 | 2 | 1 running |
-| devel | 8h | c1 | 8 | 8 | 1 queued/running |
+| debug | 1h | c1 | 4 | 2 (2GB) | 1 running |
+| devel | 8h | c1 | 8 | 8 (2GB) | 1 queued/running |
 
 ## SCGC-only Queues
 | **Queue** | **Walltime** | **Host** | **CPU** | **Memory** | **Jobs** |
 |--|--|--|--|--|--|
-| scgc-short | 8h | c2 |
-| scgc-normal | 7d | c2 |
-| scgc-long | 30d | c2 |
-| scgc-debug | 1h | c1,c2 | 20 | 32 | 1 running |
-| scgc-devel | 8h | c1,c2 | 20 | 32 | 1 queued/running |
+| scgc-short | 8h | c2 | | (2GB)
+| scgc-normal | 7d | c2 | | (2GB)
+| scgc-long | 30d | c2 | | (2GB)
+| scgc-debug | 1h | c1,c2 | 20 | 32 (2GB) | 1 running |
+| scgc-devel | 8h | c1,c2 | 20 | 32 (2GB) | 1 queued/running |
