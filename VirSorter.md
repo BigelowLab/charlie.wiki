@@ -43,3 +43,5 @@ Usage:
                      you're SURE you need it.
       --help         Show help and exit
 ```
+
+Note, the default data-dir is set to: /mnt/scgc_nfs/ref/virsorter/virsorter-data/ which was the latest version of the database as of March, 2018
