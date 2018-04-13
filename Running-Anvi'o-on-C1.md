@@ -47,5 +47,6 @@ source activate anvio4
 
 After your PBS parameters and before your terminal commands.
 
+Click [here](https://github.com/BigelowLab/charlie/wiki/Running-Anvi'o-interactive-on-a-browser-through-Bigelow-server.) for instructions on how to interactive with your Anvi'o session on C1 through a local browser.
 
 
