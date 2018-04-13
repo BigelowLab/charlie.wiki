@@ -38,7 +38,7 @@ Genome data storage version ..................: 6
 Auxiliary data storage version ...............: 2
 ```
 
-If you run a job submission using anvil, make sure you have:
+If you run a job submission using Anvi'o, make sure you have:
 ```
 module purge
 module load anaconda3
