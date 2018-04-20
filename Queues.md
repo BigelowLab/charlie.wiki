@@ -12,7 +12,7 @@ Routing queues automatically put your job into the appropriate queue based on th
 
 ## General Queues
 | **Queue** | **Walltime** | **Host** | **CPU** | **Memory (default)** | **Jobs** | **Priority** |
-|--|--|--|--|--|--|
+|--|--|--|--|--|--|--|
 | low | 3h | c1 | | (2GB) | | 10 |
 | short | 3h | c1 | | (2GB) | | 100 |
 | normal | 5h | c1 | | (2GB) | | 100 |
