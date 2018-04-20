@@ -22,7 +22,7 @@ Routing queues automatically put your job into the appropriate queue based on th
 | debug | 1h | c1 | 4 | 2 (2GB) | 1 running | | 400 |
 | devel | 8h | c1 | 8 | 8 (2GB) | 1 queued/running | | 300 |
 
-## SCGC-only Queues
+## Restricted Queues
 | **Queue** | **Walltime** | **Host** | **CPU** | **Memory** | **Jobs** | **Priority** |
 |--|--|--|--|--|--|--|
 | scgc-low | 12h | c1,c2 | | (2GB) | | 10 |
