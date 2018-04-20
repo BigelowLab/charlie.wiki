@@ -19,8 +19,8 @@ Routing queues automatically put your job into the appropriate queue based on th
 | long | 24h | c1 | | (2GB) | | 100 |
 | week | 7d | c1 | | (2GB) | | 100 |
 | fortnight | 14d | c1 | | (2GB) | | 100 |
-| debug | 1h | c1 | 4 | 2 (2GB) | 1 running | | 400 |
-| devel | 8h | c1 | 8 | 8 (2GB) | 1 queued/running | | 300 |
+| debug | 1h | c1 | 4 | 2 (2GB) | 1 running | 400 |
+| devel | 8h | c1 | 8 | 8 (2GB) | 1 queued/running | 300 |
 
 ## Restricted Queues
 | **Queue** | **Walltime** | **Host** | **CPU** | **Memory** | **Jobs** | **Priority** |
@@ -29,6 +29,6 @@ Routing queues automatically put your job into the appropriate queue based on th
 | scgc-short | 8h | c2 | | (2GB) | | 100 |
 | scgc-normal | 7d | c2 | | (2GB) | | 100 |
 | scgc-long | 30d | c2 | | (2GB) | | 100 |
-| scgc-assemble | 24h | c1,c2 | 20 | 32 (2GB) | 1 queued/running | | 300 |
-| scgc-debug | 1h | c1,c2 | 20 | 32 (2GB) | 1 running | | 400 |
-| scgc-devel | 8h | c1,c2 | 20 | 32 (2GB) | 1 queued/running | | 300 |
+| scgc-assemble | 24h | c1,c2 | 20 | 32 (2GB) | | 300 |
+| scgc-debug | 1h | c1,c2 | 20 | 32 (2GB) | 1 running | 400 |
+| scgc-devel | 8h | c1,c2 | 20 | 32 (2GB) | 1 queued/running | 300 |
