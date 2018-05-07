@@ -14,7 +14,7 @@ To get instructions:
 julia at c1 in /mnt/scgc_nfs/lab/julia/virsorter_tests
 $ wrapper_phage_contigs_sorter_iPlant.pl --help
 Usage:
-      wrapper_phage_contigs_sorter_iPlant.pl --fasta sequences.fa
+      wrapper_phage_contigs_sorter_iPlant.pl -f sequences.fa
 
     Required Arguments:
 
