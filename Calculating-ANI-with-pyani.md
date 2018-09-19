@@ -1,6 +1,4 @@
-One way to calculate ANI is by using pyani found here:
-
-[https://github.com/widdowquinn/pyani](https://github.com/widdowquinn/pyani)
+One way to calculate ANI is by using [pyani](https://github.com/widdowquinn/pyani).  pyani is installed within SCGC's anaconda3 module, and can be run on c1 and c2.
 
 To run pyani: 
 
