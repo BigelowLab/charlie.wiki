@@ -1,3 +1,7 @@
+One way to calculate ANI is by using pyani found here:
+
+[https://github.com/widdowquinn/pyani](https://github.com/widdowquinn/pyani)
+
 To run pyani: 
 
 1. place all fasta files that you'd like to compare into a directory  
