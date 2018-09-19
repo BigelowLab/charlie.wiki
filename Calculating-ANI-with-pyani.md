@@ -14,3 +14,33 @@ module load anaconda3
 average_nucleotide_identity.py -o {outfile} -i {contig_directory} -m {choose_method, we use ANIb} --workers {threads}
 ```
 
+Example PBS script:
+
+```
+#!/bin/bash                                                                                                             
+
+## set name of PBS job                                                                                                  
+#PBS -N pyani                                                                             
+
+## set the queue                                                                                                        
+#PBS -q scgc-route
+#PBS -l walltime=96:00:00                                                                                               
+#PBS -l mem=10G
+
+#PBS -l ncpus=30                                                                       
+                                                 
+#PBS -j oe                                                                                              
+#PBS -o /home/julia/out/180724_pyani.out
+
+
+module unload anaconda
+module load anaconda3
+
+indir=/mnt/scgc/simon/simonsproject/contigs/
+outdir = /mnt/scgc/simon/simonsproject/ani_out/
+
+mkdir $outdir
+
+average_nucleotide_identity.py -o ${outdir} \
+-i ${indir} -m ANIb --workers 30
+```
