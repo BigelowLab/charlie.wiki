@@ -4,7 +4,7 @@ Environment modules allow users to load and unload specific versions of a progra
 ## Use modules from certain repository
 There are two main groups of modules on Charlie.
 1. Bigelow: Modules for everyone to use
-2. SCGC: Need permission from SCGC to use
+2. SCGC: Available to use; maintained by SCGC
 
 `$ module use /mod/bigelow`
 
