@@ -73,7 +73,7 @@ Sends standard outputs to specific directory
 ### BLAST command breakdown  
 1. Load the required module system  
 For SCGC's packages, you would use the command:  
-```module use /mnt/scgc_nfs/opt/modulefiles/common/```
+```module use /mod/scgc```
 
 2.  Load the required programs, in this case, we just need SCGC's default BLAST:  
 ```module load blast```
