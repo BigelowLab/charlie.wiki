@@ -1,7 +1,7 @@
 [comparem](https://github.com/dparks1134/CompareM) is a toolbox for comparative genomics.  We are using it to calculate AAI (Average Amino Acid Identity) between genomes.  It is installed into a conda env within SCGC's anaconda3 module, so to access it you need to enter:
 
 ```
-module use /mnt/scgc_nfs/opt/modulefiles/common
+module use /mod/scgc
 module load anaconda3  
 source activate comparem
 ```
