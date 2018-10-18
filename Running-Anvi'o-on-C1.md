@@ -1,9 +1,9 @@
-Anvi'o versions 3 and 4 are installed in their own environments within SCGC's anaconda3 package.
+Anvi'o versions 3, 4 and 5 are installed in their own environments within SCGC's anaconda3 package.
 
-To load Anvi'o version 4 type:
+To load Anvi'o version 5 type:
 ```
 module load anaconda3
-source activate anvio4
+source activate anvio5
 ```
 
 To run it interactively, start an interactive session on charlie like so:
@@ -22,12 +22,12 @@ julia at c1 in ~
 $ module load anaconda3
 
 julia at c1 in ~
-$ source activate anvio4
+$ source activate anvio5
 ```
 
 From there you should be able to run any of the Anvi'o commands.  e.g.:
 ```
-(anvio4)
+(anvio5)
 julia at c1 in ~
 $ anvi-profile --version
 Anvi'o version ...............................: 4
@@ -42,7 +42,7 @@ If you run a job submission using Anvi'o, make sure you have:
 ```
 module purge
 module load anaconda3
-source activate anvio4
+source activate anvio5
 ```
 
 After your PBS parameters and before your terminal commands.
