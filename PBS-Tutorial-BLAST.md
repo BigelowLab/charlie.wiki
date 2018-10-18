@@ -28,7 +28,7 @@ Putting together a job submission requires you provide the parameters required t
 #PBS -e /home/kguay/errors/
 #PBS -o /home/kguay/out/
   
-module use /mnt/scgc_nfs/opt/modulefiles/common/
+module use /mod/scgc
 module load blast
 blastx -query my_seqs.fasta -db nr -outfmt 6 -num_descriptions 10 -num_alignments 10 -evalue 0.001 -num_threads 8 -o outputblastfile.txt
 ```
