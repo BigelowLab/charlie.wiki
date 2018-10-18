@@ -6,7 +6,7 @@ To run pyani:
 2. Load SCGC's anaconda3 module
 
 ```
-module use /mnt/scgc_nfs/opt/modulefiles/common
+module use /mod/scgc
 
 module load anaconda3
 ```
