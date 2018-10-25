@@ -5,10 +5,6 @@
 ## Modules
 [Using Modules](modules)  
 
-## Software
-[Software Wrappers](wrappers)  
-[Mothur](mothur)  
-
 ## General Tutorials
 [Jupyter notebooks](Running-a-jupyter-notebook-from-an-interactive-session)
 
