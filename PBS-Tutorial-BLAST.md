@@ -33,7 +33,6 @@ module load blast
 blastx -query my_seqs.fasta -db nr -outfmt 6 -num_descriptions 10 -num_alignments 10 -evalue 0.001 -num_threads 8 -o outputblastfile.txt
 ```
 
-
 ### Submit the job
 Once you've put together this submission text, submit the job by typing:  
 ```qsub ~/blast_script.sh```
@@ -45,7 +44,6 @@ Once your job is finished, it will disappear from the queue.
 
 ## What does it all mean?   
 ### PBS commands breakdown
-TODO: Kevin, correct me if I'm wrong about these PBS parms...  
 Script name will show up in the PBS queue:  
 ```#PBS -N script-name```
 
@@ -54,12 +52,12 @@ Use submission environment:
 
 Choose which queue to submit to:  
 *link here to PBS queues options*  
-```#PBS -q short```
+```#PBS -q route```
 
 Set max time for run:  
 ```#PBS -l walltime=00:20:00```
 
-TODO: My understanding of this particular command is fuzzy.  For BLAST, there's a --num_threads command.  If I input ```num_threads=20``` then should my ```ncpus=20```?  Does the user have to have an understanding of how many cpus there are per node when choosing these parameters?  
+TODO: My understanding of this particular command is fuzzy.  For BLAST, there's a --num_threads command.  If I input ```num_threads=20``` then should my ```ncpus=20```? Leave select=1 regardless of how many cpus you are using.
 Set the number of nodes and cpus per node:  
 ```#PBS -l select=1:ncpus=1```
 
