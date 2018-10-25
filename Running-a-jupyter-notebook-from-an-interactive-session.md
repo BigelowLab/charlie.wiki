@@ -20,28 +20,18 @@ unset XDG_RUNTIME_DIR
 
 ```  
 
-
 ### 3. Start a jupyter notebook session
 
 Run:
 
-
 On c2:
 ```
-jupyter notebook --no-browser --port=8888
+jupyter notebook --no-browser --port=8888 --ip=10.2.1.61
 ```
 
-On c1, the local ip address is required:
+On c1:
 ```
-jupyter notebook --no-browser --port=8888 --ip=127.0.0.1
+jupyter notebook --no-browser --port=8888 --ip=10.2.1.51
 ```
-
-### 4. Then in a terminal on your local machine, enter:
-
-```
-ssh -t -t julia@cfe.bigelow.org -L 8888:localhost:8888 ssh c2 -L 8888:localhost:8888
-```
-
-... changing c2 to c1 if your session is on c1...
 
 ### 5. Copy and paste the URL from your notebook session into a browser on your local machine.
