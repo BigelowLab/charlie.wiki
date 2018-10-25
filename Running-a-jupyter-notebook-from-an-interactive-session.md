@@ -17,7 +17,6 @@ Run:
 module load anaconda3
 
 unset XDG_RUNTIME_DIR
-
 ```  
 
 ### 3. Start a jupyter notebook session
