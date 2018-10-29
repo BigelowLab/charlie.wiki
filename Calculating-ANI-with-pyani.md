@@ -9,6 +9,7 @@ To run pyani:
 module use /mod/scgc
 
 module load anaconda3
+module load blast
 ```
 
 3. Run pyani:  
