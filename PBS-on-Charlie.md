@@ -29,7 +29,7 @@ If everything has worked correctly PBS will print the jobID tag to your terminal
 
 For example, when we type `qsub submission.sh` on the command line, PBS prints `787.cfe1`, so our jobID is 787.cfe1.
 
-The script below is an example format of a basic submission script:
+The script below is an example format of a basic submission script.  Note that lines that set PBS parameters begin with `#PBS`.
 ```
 #!/bin/bash                                                                     
 
