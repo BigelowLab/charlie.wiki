@@ -17,7 +17,7 @@ Charlie is Bigelow’s High Performance Computer, cfe is the front end of Charli
 
 Not logging on to c1 to submit jobs directly is a good thing, because we can much more efficiently schedule computing resources using PBS and submitting jobs from cfe. In short, we will only use cfe as a log in and file management platform, all jobs must be sent to c1 through the scheduler to be run.   
 
-## Submitting a job from CFE
+## Submitting a job from CFE with `qsub shellscript.sh`
 
 In order to submit a job to the PBS scheduler from cfe, first we will write a submission script. To write your first submission script, create a new file called _submission.sh_ and follow the steps outlined in the **Submission Script Guidelines** section. 
 
@@ -63,7 +63,7 @@ The script creates a new job named script_name that has access to 1 cpu for 10 m
 
 Managing output and error files will be important for the user. Before submitting this script you should change vcc to your username so that output and error files end up in your home directory. Then create an output directory in your home directory by typing the command `mkdir output` on the command line.
 
-## View Job Status
+## View Job Status with `qstat`
 
 We can monitor how our submitted jobs are progressing by typing `qstat` on the command line. This will generate a table similar to the one below. Here the user vcc is running the submission script script_name four times. In the status (S) column, two jobs are marked with E, meaning that the job has finished. The third job, 792.cfe1, is marked with R, indicating that it is running, while the fourth job marked Q is waiting to be run in the normal Queue.  
 ```
@@ -89,7 +89,7 @@ Job ID          Username Queue    Jobname            SessID NDS TSK Memory Time 
 ```
 
 
-## Modify job Parameters
+## Modify job Parameters with `qalter`
 
 Most of the job parameters can be modified while the job is waiting in the queue to be run. Once the jobs is running, however, we will only be able to decrease the amount of wall time for the job. 
 
@@ -99,7 +99,7 @@ For example we could increase the wall time of job 793.cfe1 since it is still in
 In the event that our job status is R, then we may decrease the wall time of our job. For example, we could decrease the wall time of 792.cfe to 5 minutes from the 10 minutes that it was originally assigned using the command `qalter -l walltime=05:00  792`.
 
 
-## Delete a Job
+## Delete a Job with `qdel`
 
 Deleting a jobs using PBS is easy. Simply type the command `qdel <job ID>` into the command line while logged in on cfe. For instance, if we were to delete the submission.sh job submission from above, the command would be `qdel 787.cfe1`.
 
