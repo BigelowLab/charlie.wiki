@@ -18,3 +18,4 @@
 [Turbomole](Turbomole)
 
 ## Troubleshooting
+[Common Errors](common-errors)  
