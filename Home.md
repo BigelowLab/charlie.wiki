@@ -20,11 +20,7 @@ Use ssh to securely log into the Charlie front end (cfe):
 
 ### Windows
 There are two options for connecting to Charlie using a Windows computer:
-1. PuTTY
-2. Web portal
 
-#### PuTTY
-Download and install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
+**PuTTY** Download and install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
 
-#### Web portal
-Open your web browser and go to https://cfe.bigelow.org/shell/
+**Web portal** Open your web browser and go to https://cfe.bigelow.org/shell/
