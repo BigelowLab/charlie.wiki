@@ -6,4 +6,17 @@
 **c3:** Dell R610 stack
 **cdata:** SGI NetApp storage cluster on c2  
 
+## Requesting an account
+To request an account on Charlie, please download and complete the Account Request Form in Storage > Resources > IT > Forms. If you do not have access to storage, please email helpdesk@bigelow.org to request a form. Once your request has been approved and the account created, you will receive an email with your username and a temporary password. You will be prompted to change  this password the first time that you log in.
 
+## Connecting to Charlie
+
+### MacOS and Linux
+Open a terminal application (Mac: /Applications/Utilities/Terminal)
+
+Use ssh to securely log into the Charlie front end (cfe):  
+`ssh username@cfe.bigelow.org`  
+(this can be shortened to `ssh cfe` if your username on cfe is the same as on your computer and if you are using Bigelow's DNS server.)
+
+### Windows
+There are two options 
