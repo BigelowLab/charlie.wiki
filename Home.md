@@ -27,4 +27,4 @@ There are two options for connecting to Charlie using a Windows computer:
 Code is not run directly on cfe, which has very limited resources. Rather jobs are submitted to Charlie's nodes (e.g. c1, c2, and c3) using the [PBS Pro job scheduler](PBS-on-Charlie). Only basic programs and utilities are installed on the nodes themselves. To use software packages that are not installed locally (or a different version than what is installed locally) you will use [environment modules](modules).
 
 ## Troubleshooting
-There is a great community of Charlie users on the [Bigelow Slack workspace](https://bigelowlab.slack.com/). Channels include: #comp-charlie and #comp-code. Please post questions there before emailing helpdesk@bigelow.org.
+There is an active community of Charlie users on the [Bigelow Slack workspace](https://bigelowlab.slack.com/). Channels include: #comp-charlie and #comp-code. Please post questions there before emailing helpdesk@bigelow.org.
