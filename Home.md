@@ -15,5 +15,3 @@
 [Using Modules](modules)  
 
 ## Software
-[Software Wrappers](wrappers)  
-[Mothur](mothur)  
