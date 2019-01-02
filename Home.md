@@ -19,8 +19,9 @@ Use ssh to securely log into the Charlie front end (cfe):
 (this can be shortened to `ssh cfe` if your username on cfe is the same as on your computer and if you are using Bigelow's DNS server.)
 
 ### Windows
-There are two options for connecting to Charlie using a Windows computer:
-
-**PuTTY** Download and install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
-
+There are two options for connecting to Charlie using a Windows computer:  
+**PuTTY** Download and install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).  
 **Web portal** Open your web browser and go to https://cfe.bigelow.org/shell/
+
+## Using Charlie
+Code is not run directly on cfe, which has very limited resources. Rather jobs are submitted to Charlie's nodes (e.g. c1, c2, and c3) using the PBS Pro job scheduler.
