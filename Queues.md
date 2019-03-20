@@ -6,8 +6,8 @@ Routing queues automatically put your job into the appropriate queue based on th
 
 | **Route Queue** | **Queues** |
 |-----------------|------------|
-| route | short, normal, long, xlong |
-| scgc-route | scgc-[short, normal, long] |
+| route | normal, high, long |
+| scgc-route | scgc-normal, scgc-high, scgc-long |
 
 
 ## General Queues
