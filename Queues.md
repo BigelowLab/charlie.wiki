@@ -13,22 +13,17 @@ Routing queues automatically put your job into the appropriate queue based on th
 ## General Queues
 | **Queue** | **Walltime** | **Host** | **CPU** | **Memory (default)** | **Jobs** | **Priority** |
 |--|--|--|--|--|--|--|
-| low | 3h | c1 | | (2GB) | | 10 |
-| short | 3h | c1 | | (2GB) | | 100 |
-| normal | 5h | c1 | | (2GB) | | 100 |
-| long | 24h | c1 | | (2GB) | | 100 |
-| week | 7d | c1 | | (2GB) | | 100 |
-| fortnight | 14d | c1 | | (2GB) | | 100 |
-| debug | 1h | c1 | 4 | 2 (2GB) | 1 running | 400 |
-| devel | 8h | c1 | 8 | 8 (2GB) | 1 queued/running | 300 |
+| normal | 2w | c1,c3    |   | (2GB) |             | 100 |
+| high   | 2w | c1,c3    |   | (2GB) |             | 150 |
+| long   | 6w | c1,c3    |   | (2GB) |             | 100 |
+| low    | 8h | c1,c2,c3 |   | (2GB) |             | 10  |
+| devel  | 8h | c1,c3    | 8 | 8 (2GB) | 1 running | 300 |
 
 ## Restricted Queues
 | **Queue** | **Walltime** | **Host** | **CPU** | **Memory** | **Jobs** | **Priority** |
 |--|--|--|--|--|--|--|
-| scgc-low | 12h | c1,c2 | | (2GB) | | 10 |
-| scgc-short | 8h | c2 | | (2GB) | | 100 |
-| scgc-normal | 7d | c2 | | (2GB) | | 100 |
-| scgc-long | 30d | c2 | | (2GB) | | 100 |
-| scgc-assemble | 24h | c1,c2 | 20 | 32 (2GB) | | 300 |
-| scgc-debug | 1h | c1,c2 | 20 | 32 (2GB) | 1 running | 400 |
-| scgc-devel | 8h | c1,c2 | 20 | 32 (2GB) | 1 queued/running | 300 |
+| scgc-normal | 2w | c2,c3    |   | (2GB) |             | 100 |
+| scgc-high   | 2w | c2,c3    |   | (2GB) |             | 150 |
+| scgc-long   | 6w | c2,c3    |   | (2GB) |             | 100 |
+| scgc-low    | 8h | c1,c2,c3 |   | (2GB) |             | 10  |
+| scgc-devel  | 8h | c2,c3    | 8 | 8 (2GB) | 1 running | 300 |
