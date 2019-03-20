@@ -1,4 +1,3 @@
-<img src="https://raw.github.com/BigelowLab/charlie/master/charlie.svg?sanitize=true">
 
 ## Topology
 **charlie:** Bigelow's high performance computing cluster (HPCC), consisting of multiple nodes  
