@@ -14,14 +14,14 @@ Routing queues automatically put your job into the appropriate queue based on th
 | **Queue** | **Walltime** | **Host** | **CPU** | **Memory (default)** | **Jobs** | **Priority** |
 |--|--|--|--|--|--|--|
 | normal | 2w | c1,c3    |   | (2GB) |             | 100 |
-| high   | 2w | c1,c3    |   | (2GB) |             | 150 |
-| long   | 6w | c1,c3    |   | (2GB) |             | 100 |
 | low    | 8h | c1,c2,c3 |   | (2GB) |             | 10  |
 | devel  | 8h | c1,c3    | 8 | 8 (2GB) | 1 running | 300 |
 
 ## Restricted Queues
 | **Queue** | **Walltime** | **Host** | **CPU** | **Memory** | **Jobs** | **Priority** |
 |--|--|--|--|--|--|--|
+| high        | 2w | c1,c3    |   | (2GB) |             | 150 |
+| long        | 6w | c1,c3    |   | (2GB) |             | 100 |
 | scgc-normal | 2w | c2,c3    |   | (2GB) |             | 100 |
 | scgc-high   | 2w | c2,c3    |   | (2GB) |             | 150 |
 | scgc-long   | 6w | c2,c3    |   | (2GB) |             | 100 |
