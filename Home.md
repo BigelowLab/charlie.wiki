@@ -1,7 +1,9 @@
 <img src="https://raw.github.com/BigelowLab/charlie/master/bigelow-hpc.svg?sanitize=true">
-<img src="https://raw.github.com/BigelowLab/charlie/master/charlie.svg?sanitize=true">
 
 ## Topology
+
+<img src="https://raw.github.com/BigelowLab/charlie/master/charlie.svg?sanitize=true">
+
 **charlie:** Bigelow's high performance computing cluster (HPCC), consisting of multiple nodes  
 **sfe:** Secure front end - for remote login without VPN  
 **cfe:** Charlie front end - where jobs are submitted  
