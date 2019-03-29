@@ -11,11 +11,12 @@
 ## Bioinformatics
 [BLAST](PBS-Tutorial-BLAST)  
 [Running Anvi'o](Running-Anvi'o-on-C1)  
-[VirSorter](https://github.com/BigelowLab/charlie/wiki/VirSorter)  
+[VirSorter](VirSorter)  
 [ANI Calculation](Calculating-ANI-with-pyani)  
 [AAI Calculation](AAI-with-comparem)  
 [Prokka](Prokka)  
 [Turbomole](Turbomole)
+[sag-mg-recruit](Metagenomic-Read-Recruitment-to-SAGs)
 
 ## Troubleshooting
 [Common Errors](common-errors)  
