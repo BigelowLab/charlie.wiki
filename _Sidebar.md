@@ -16,7 +16,8 @@
 [AAI Calculation](AAI-with-comparem)  
 [Prokka](Prokka)  
 [Turbomole](Turbomole)  
-[sag-mg-recruit](Metagenomic-Read-Recruitment-to-SAGs)
+[sag-mg-recruit](Metagenomic-Read-Recruitment-to-SAGs)  
+[Other Bioinformatics Software](Other-Bioinformatics-Software)
 
 ## Troubleshooting
 [Common Errors](common-errors)  
