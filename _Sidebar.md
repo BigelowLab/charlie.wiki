@@ -12,7 +12,7 @@
 [BLAST](PBS-Tutorial-BLAST)  
 [Running Anvi'o](Running-Anvi'o-on-C1)  
 [VirSorter](VirSorter)  
-[ANI Calculation](Calculating-ANI-with-pyani)  
+[ANI Calculation](ANI-Calculators)  
 [AAI Calculation](AAI-with-comparem)  
 [Prokka](Prokka)  
 [Turbomole](Turbomole)  
