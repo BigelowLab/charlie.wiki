@@ -40,7 +40,7 @@ Options:
   -h, --help             Show this message and exit.
 ```  
 
-Each run requires a table listing input metagenomes and a table listing input SAGs.  Example input tables can be found [here.](https://github.com/BigelowLab/sag-mg-recruit/tree/master/templates) Make sure you also specify a new directory for output files.
+Each run requires a table listing input metagenomes and a table listing input SAGs.  Example input tables can be found [here.](https://github.com/BigelowLab/sag-mg-recruit/tree/master/templates) Make sure you also specify a new directory for output files using the --outdir parameter.
 
 This workflow is not necessarily optimized for our current HPC environment as it was written pre-scheduler installation.  It runs metagenomic read recruitment to SAGs one pair at a time.  Good parameters to run this workflow might be 12 - 30 cores and a walltime dependent upon how many metagenomes and sags you are looking to compare as well as the size of your input metagenomes, something between 24 hours and a week.  
 
