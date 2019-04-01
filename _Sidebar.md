@@ -9,14 +9,15 @@
 [Jupyter notebooks](Running-a-jupyter-notebook-from-an-interactive-session)
 
 ## Bioinformatics
-[BLAST](PBS-Tutorial-BLAST)  
-[Running Anvi'o](Running-Anvi'o-on-C1)  
-[VirSorter](VirSorter)  
-[ANI Calculation](ANI-Calculators)  
 [AAI Calculation](AAI-with-comparem)  
+[ANI Calculation](ANI-Calculators)  
+[Anvi'o](Running-Anvi'o-on-C1)  
+[BLAST](PBS-Tutorial-BLAST)  
+[dada2](dada2)  
 [Prokka](Prokka)  
-[Turbomole](Turbomole)  
 [sag-mg-recruit](Metagenomic-Read-Recruitment-to-SAGs)  
+[Turbomole](Turbomole)  
+[VirSorter](VirSorter)  
 [Other Bioinformatics Software](Other-Bioinformatics-Software)
 
 ## Troubleshooting
